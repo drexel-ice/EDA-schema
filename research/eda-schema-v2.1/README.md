@@ -69,10 +69,7 @@ cd research/eda-schema-v2.1/notebooks
 jupyter notebook Analysis-NG45.ipynb
 ```
 
-Point the notebook to the extracted v2.1 open-dataset folder for the relevant PDK. The v2.0 Parquet dumps are read from either:
-
-- `$EDA_SCHEMA_V2_DATASET/{pdk}`
-- `/mnt/swapresearchdata/eda-schema-V2-datasets/{pdk}`
+Point the notebook to the extracted v2.1 open-dataset folder for the relevant PDK. The v2.0 Parquet dumps are read from `$EDA_SCHEMA_V2_DATASET/{pdk}`.
 
 Figures and CSVs are written to `results/`. Example files include:
 
