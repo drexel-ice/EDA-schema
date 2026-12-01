@@ -11,6 +11,19 @@ should match the version published to PyPI under the
 
 ## [Unreleased]
 
+### Added
+- **EDA-Schema-v2.1 BPBF analysis**: Added per-PDK notebooks, result figures, and CSV summaries for the v2.1 Barely-Pass / Barely-Fail open dataset under `research/eda-schema-v2.1/`.
+
+### Changed
+- CI now runs on pushes to every branch, not only `main` and `dev`.
+- Pinned `ruff` to `0.15.12` in `requirements-dev.txt` so that lint results do not change with new Ruff releases.
+
+### Removed
+- Removed the generated log `dataset/test/openroad_dataloader.log` from version control.
+
+### Fixed
+- Removed an internal server path from the v2.1 research README; the notebooks read the v2.0 dataset from `$EDA_SCHEMA_V2_DATASET`.
+
 ## [2.0.0] - 2026-05-04
 
 Major release of EDA-Schema with a redesigned multimodal datamodel, ParquetDB-backed storage, expanded OpenROAD dataset support, updated documentation, contribution policies, and release infrastructure.
