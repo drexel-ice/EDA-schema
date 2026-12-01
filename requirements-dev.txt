@@ -9,4 +9,4 @@ seaborn>=0.11
 Sphinx>=9.0.4
 sphinx_rtd_theme>=3.1.0
 black>=26.3.1
-ruff>=0.15.12
+ruff==0.15.12
