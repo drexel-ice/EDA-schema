@@ -15,6 +15,7 @@ should match the version published to PyPI under the
 - **EDA-Schema-v2.1 BPBF analysis**: Added per-PDK notebooks, result figures, and CSV summaries for the v2.1 Barely-Pass / Barely-Fail open dataset under `research/eda-schema-v2.1/`.
 
 ### Changed
+- CI now runs on pushes to every branch, not only `main` and `dev`.
 - Pinned `ruff` to `0.15.12` in `requirements-dev.txt` so that lint results do not change with new Ruff releases.
 
 ### Removed
