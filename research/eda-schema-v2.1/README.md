@@ -97,7 +97,7 @@ If you use the dataset, notebooks, or related EDA-Schema research, please cite t
   title={EDA-schema: A graph datamodel schema and open dataset for digital design automation},
   author={Shrestha, P. and Aversa, A. and Phatharodom, S. and Savidis, I.},
   booktitle={Proceedings of the ACM Great Lakes Symposium on VLSI (GLSVLSI)},
-  pages={1--8},
+  pages={69--77},
   year={2024},
   month={Jun.}
 }

@@ -278,12 +278,12 @@ EDA-Schema publishes a large-scale OpenROAD dataset with the operating points, s
 
 ## Citation
 
-If you use EDA-Schema in your research, please cite:
+If you use EDA-Schema in your research, please cite the following (also in [`CITATION.cff`](CITATION.cff)):
 
 ```bibtex
 @article{shrestha2026edaschemav2,
   title={EDA-Schema-V2: A Multimodal Schema, Open Datasets, and Benchmarks for Machine Learning in Digital Physical Design},
-  author={Shrestha, P. and Aversa, A. and and Savidis, I.},
+  author={Shrestha, P. and Aversa, A. and Savidis, I.},
   journal={arXiv preprint arXiv:2605.06952},
   pages={1--39},
   year={2026},
@@ -294,7 +294,7 @@ If you use EDA-Schema in your research, please cite:
   title={EDA-schema: A graph datamodel schema and open dataset for digital design automation},
   author={Shrestha, P. and Aversa, A. and Phatharodom, S. and Savidis, I.},
   booktitle={Proceedings of the ACM Great Lakes Symposium on VLSI (GLSVLSI)},
-  pages={1--8},
+  pages={69--77},
   year={2024},
   month={Jun.}
 }
