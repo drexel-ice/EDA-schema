@@ -1,0 +1,69 @@
+cff-version: 1.2.0
+message: "If you use EDA-Schema in your research, please cite the paper below."
+type: software
+title: "EDA-Schema"
+abstract: >-
+  A multimodal datamodel and framework for representing, storing, and analyzing digital circuit physical design data
+  across the RTL to GDSII flow.
+authors:
+  - family-names: Shrestha
+    given-names: Pratik
+    affiliation: Drexel University
+    orcid: "https://orcid.org/0000-0002-7128-0893"
+  - family-names: Aversa
+    given-names: Alec
+    affiliation: Drexel University
+    orcid: "https://orcid.org/0000-0001-9432-5073"
+  - family-names: Savidis
+    given-names: Ioannis
+    affiliation: Drexel University
+    orcid: "https://orcid.org/0000-0003-4230-1795"
+version: 2.0.0
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/drexel-ice/EDA-schema"
+keywords:
+  - electronic design automation
+  - physical design
+  - datasets
+  - machine learning
+preferred-citation:
+  type: article
+  title: "EDA-Schema-V2: A Multimodal Schema, Open Datasets, and Benchmarks for Machine Learning in Digital Physical Design"
+  authors:
+    - family-names: Shrestha
+      given-names: Pratik
+      affiliation: Drexel University
+      orcid: "https://orcid.org/0000-0002-7128-0893"
+    - family-names: Aversa
+      given-names: Alec
+      affiliation: Drexel University
+      orcid: "https://orcid.org/0000-0001-9432-5073"
+    - family-names: Savidis
+      given-names: Ioannis
+      affiliation: Drexel University
+      orcid: "https://orcid.org/0000-0003-4230-1795"
+  journal: "arXiv preprint arXiv:2605.06952"
+  doi: 10.48550/arXiv.2605.06952
+  url: "https://arxiv.org/abs/2605.06952"
+  month: 5
+  year: 2026
+references:
+  - type: conference-paper
+    title: "EDA-schema: A Graph Datamodel Schema and Open Dataset for Digital Design Automation"
+    authors:
+      - family-names: Shrestha
+        given-names: Pratik
+      - family-names: Aversa
+        given-names: Alec
+      - family-names: Phatharodom
+        given-names: Saran
+      - family-names: Savidis
+        given-names: Ioannis
+    collection-title: "Proceedings of the Great Lakes Symposium on VLSI 2024"
+    conference:
+      name: "Great Lakes Symposium on VLSI (GLSVLSI 2024)"
+    doi: 10.1145/3649476.3658718
+    start: 69
+    end: 77
+    month: 6
+    year: 2024
