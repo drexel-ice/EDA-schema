@@ -13,6 +13,7 @@ should match the version published to PyPI under the
 
 ### Added
 - **EDA-Schema-v2.1 BPBF analysis**: Added per-PDK notebooks, result figures, and CSV summaries for the v2.1 Barely-Pass / Barely-Fail open dataset under `research/eda-schema-v2.1/`.
+- Added `CITATION.cff`.
 
 ### Changed
 - CI now runs on pushes to every branch, not only `main` and `dev`.
@@ -22,6 +23,7 @@ should match the version published to PyPI under the
 - Removed the generated log `dataset/test/openroad_dataloader.log` from version control.
 
 ### Fixed
+- Corrected the page numbers of the GLSVLSI 2024 paper and an author-list typo in the README citations.
 - Removed an internal server path from the v2.1 research README; the notebooks read the v2.0 dataset from `$EDA_SCHEMA_V2_DATASET`.
 
 ## [2.0.0] - 2026-05-04
